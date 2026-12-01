@@ -8,7 +8,15 @@ export const club = {
   short: 'DLGC',
   site: 'Camphill, Great Hucklow',
   founded: 1935,
-  publicSite: 'https://www.glidingclub.org.uk/',
+  /**
+   * THE CLUB'S PUBLIC WEBSITE, as this portal links to it: under the sign-in
+   * pages ("Not a member?") and in the footer of every page. From December
+   * 2026 that is the new public site (flights, courses and bookings), which
+   * has a "Members" button leading back here. The earlier public website is
+   * https://www.glidingclub.org.uk/ ; put that back here to link to it instead.
+   * This portal is https://members.camphillgliding.co.uk .
+   */
+  publicSite: 'https://www.camphillgliding.co.uk/',
   facebookPage: 'https://www.facebook.com/camphillglidingclub/',
   bga: 'https://www.gliding.co.uk/',
   bgaLadder: 'https://bgaladder.net/',

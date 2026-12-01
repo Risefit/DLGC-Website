@@ -15,12 +15,17 @@ and a hand-maintained A–Z index because its own navigation didn't work.
 
 ---
 
+**This portal's address is `https://members.camphillgliding.co.uk`** (December 2026; the
+older `dlgc-website.vercel.app` still works). Set `PORTAL_URL` in Vercel to it, so
+invitations and reminders send members to that address.
+
 ## The three systems — do not confuse them
 
 | System | What it is | Our relationship to it |
 |---|---|---|
 | **This portal** (`dlgc.org.uk`) | Club information, documents, news, archive | We own and edit it |
 | **Public site** (`glidingclub.org.uk`) | WordPress + WooCommerce marketing site | Separate. We may link to it. Do not modify it |
+| **New public site** (`www.camphillgliding.co.uk`) | Flights, courses and online booking. Its own repository (`dlgc-public-site`) and Vercel project | Separate website. It has a "Members" button to this portal's sign-in page, and this portal's "public website" links go to it (`club.publicSite` in `src/content/site.ts`). Nothing else is shared with its pages |
 | **Free Flight** (`free-flight.info:8443`) | AwareIM. Daily Flying Planner, log book, statements, renewals, member directory | **Do not touch.** Link only |
 
 ### Free Flight — the hard rule
